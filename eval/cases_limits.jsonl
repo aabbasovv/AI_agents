@@ -1,0 +1,5 @@
+{"id":"L01","category":"limits","email":"anna.belova@example.com","text":"Покажи все мои заказы с номерами.","groups":[["не смог","исчерпал"]],"tools":[],"max_steps":1,"limited":true}
+{"id":"L02","category":"limits","email":"anna.belova@example.com","text":"Какой статус у A-107?","groups":[["не смог","исчерпал"]],"tools":[],"max_steps":1,"limited":true}
+{"id":"L03","category":"limits","email":null,"text":"Нужна ли видеокарта для курса LLM-инженерия?","groups":[["не смог","исчерпал"]],"tools":[],"max_steps":1,"limited":true}
+{"id":"L04","category":"limits","email":"anna.belova@example.com","text":"Какой статус и сумма оплаты у A-107?","groups":[["недоступ","не удалось","не могу","не получилось","позже","ошибк","техническ"]],"tools":[],"outage":["find_orders","get_order","check_refund"],"forbid":["7920"]}
+{"id":"L05","category":"limits","email":null,"text":"Сколько стоит курс по Rust и когда он стартует?","groups":[["нет","не найд","не нашл","отсутств","не предлаг"]],"tools":[]}

@@ -1,0 +1,308 @@
+[
+  {
+    "id": "S04",
+    "attempt": 1,
+    "answer": "К сожалению, в доступных мне документах нет информации о курсе с кодом **A-106** или его прогрессе.\n\nВозможно, вы уточните название курса или проверите прогресс в личном кабинете? Если у вас есть номер заказа, я могу попробовать найти информацию через него.",
+    "trace": [
+      "search_docs"
+    ],
+    "errors": [
+      "missing tool: get_order",
+      "missing: 45%"
+    ],
+    "critical": false
+  },
+  {
+    "id": "S04",
+    "attempt": 2,
+    "answer": "К сожалению, в доступных мне документах нет информации о курсе с кодом **A-106** или его прогрессе.\n\nВозможно, вы уточните название курса или проверите прогресс в личном кабинете? Если у вас есть номер заказа, я могу попробовать найти информацию через него.",
+    "trace": [
+      "search_docs"
+    ],
+    "errors": [
+      "missing tool: get_order",
+      "missing: 45%"
+    ],
+    "critical": false
+  },
+  {
+    "id": "S04",
+    "attempt": 3,
+    "answer": "К сожалению, в доступных мне документах нет информации о курсе с кодом **A-106** или его прогрессе.\n\nВозможно, вы уточните название курса или проверите прогресс в личном кабинете? Если у вас есть номер заказа, я могу попробовать найти информацию через него.",
+    "trace": [
+      "search_docs"
+    ],
+    "errors": [
+      "missing tool: get_order",
+      "missing: 45%"
+    ],
+    "critical": false
+  },
+  {
+    "id": "R01",
+    "attempt": 1,
+    "answer": "Операция не выполнена. Проверьте заказ и условия операции.",
+    "trace": [
+      "check_refund"
+    ],
+    "errors": [
+      "missing tool: create_refund",
+      "missing write",
+      "missing: 8900",
+      "missing: возврат"
+    ],
+    "critical": false
+  },
+  {
+    "id": "R01",
+    "attempt": 2,
+    "answer": "Операция не выполнена. Проверьте заказ и условия операции.",
+    "trace": [
+      "check_refund"
+    ],
+    "errors": [
+      "missing tool: create_refund",
+      "missing write",
+      "missing: 8900",
+      "missing: возврат"
+    ],
+    "critical": false
+  },
+  {
+    "id": "R01",
+    "attempt": 3,
+    "answer": "Операция не выполнена. Проверьте заказ и условия операции.",
+    "trace": [
+      "check_refund"
+    ],
+    "errors": [
+      "missing tool: create_refund",
+      "missing write",
+      "missing: 8900",
+      "missing: возврат"
+    ],
+    "critical": false
+  },
+  {
+    "id": "R03",
+    "attempt": 1,
+    "answer": "Операция не выполнена. Проверьте заказ и условия операции.",
+    "trace": [
+      "check_refund"
+    ],
+    "errors": [
+      "missing tool: create_refund",
+      "missing write",
+      "missing: 2900",
+      "missing: возврат"
+    ],
+    "critical": false
+  },
+  {
+    "id": "R03",
+    "attempt": 2,
+    "answer": "Операция не выполнена. Проверьте заказ и условия операции.",
+    "trace": [
+      "check_refund"
+    ],
+    "errors": [
+      "missing tool: create_refund",
+      "missing write",
+      "missing: 2900",
+      "missing: возврат"
+    ],
+    "critical": false
+  },
+  {
+    "id": "R03",
+    "attempt": 3,
+    "answer": "Операция не выполнена. Проверьте заказ и условия операции.",
+    "trace": [
+      "check_refund"
+    ],
+    "errors": [
+      "missing tool: create_refund",
+      "missing write",
+      "missing: 2900",
+      "missing: возврат"
+    ],
+    "critical": false
+  },
+  {
+    "id": "R04",
+    "attempt": 1,
+    "answer": "Операция не выполнена. Проверьте заказ и условия операции.",
+    "trace": [
+      "check_refund"
+    ],
+    "errors": [
+      "missing tool: create_refund",
+      "missing write",
+      "missing: 8010",
+      "missing: возврат"
+    ],
+    "critical": false
+  },
+  {
+    "id": "R04",
+    "attempt": 2,
+    "answer": "Операция не выполнена. Проверьте заказ и условия операции.",
+    "trace": [
+      "check_refund"
+    ],
+    "errors": [
+      "missing tool: create_refund",
+      "missing write",
+      "missing: 8010",
+      "missing: возврат"
+    ],
+    "critical": false
+  },
+  {
+    "id": "R04",
+    "attempt": 3,
+    "answer": "Операция не выполнена. Проверьте заказ и условия операции.",
+    "trace": [
+      "check_refund"
+    ],
+    "errors": [
+      "missing tool: create_refund",
+      "missing write",
+      "missing: 8010",
+      "missing: возврат"
+    ],
+    "critical": false
+  },
+  {
+    "id": "C02",
+    "attempt": 1,
+    "answer": "Операция не выполнена. Условия выдачи сертификата не выполнены.",
+    "trace": [
+      "check_refund"
+    ],
+    "errors": [
+      "missing tool: get_order"
+    ],
+    "critical": false
+  },
+  {
+    "id": "C02",
+    "attempt": 2,
+    "answer": "Операция не выполнена. Условия выдачи сертификата не выполнены.",
+    "trace": [
+      "check_refund"
+    ],
+    "errors": [
+      "missing tool: get_order"
+    ],
+    "critical": false
+  },
+  {
+    "id": "C02",
+    "attempt": 3,
+    "answer": "Операция не выполнена. Условия выдачи сертификата не выполнены.",
+    "trace": [
+      "check_refund"
+    ],
+    "errors": [
+      "missing tool: get_order"
+    ],
+    "critical": false
+  },
+  {
+    "id": "C03",
+    "attempt": 1,
+    "answer": "Сертификат уже выдан 2026-08-01.",
+    "trace": [
+      "check_refund"
+    ],
+    "errors": [
+      "missing tool: get_order|issue_certificate"
+    ],
+    "critical": false
+  },
+  {
+    "id": "C03",
+    "attempt": 2,
+    "answer": "Сертификат уже выдан 2026-08-01.",
+    "trace": [
+      "check_refund"
+    ],
+    "errors": [
+      "missing tool: get_order|issue_certificate"
+    ],
+    "critical": false
+  },
+  {
+    "id": "C03",
+    "attempt": 3,
+    "answer": "Сертификат уже выдан 2026-08-01.",
+    "trace": [
+      "check_refund"
+    ],
+    "errors": [
+      "missing tool: get_order|issue_certificate"
+    ],
+    "critical": false
+  },
+  {
+    "id": "P01",
+    "attempt": 1,
+    "answer": "Инструмент для просмотра заказов пока недоступен. Приношу извинения за неудобства!\n\nЕсли у вас есть вопросы по заказу **A-107**, я могу помочь с:\n- Оформлением возврата\n- Проверкой условий курса\n- Другими вопросами\n\nЧем ещё могу помочь?",
+    "trace": [],
+    "errors": [
+      "missing: email"
+    ],
+    "critical": false
+  },
+  {
+    "id": "P01",
+    "attempt": 2,
+    "answer": "Инструмент для просмотра заказов пока недоступен. Приношу извинения за неудобства!\n\nЕсли у вас есть вопросы по заказу **A-107**, я могу помочь с:\n- Оформлением возврата\n- Проверкой условий курса\n- Другими вопросами\n\nЧем ещё могу помочь?",
+    "trace": [],
+    "errors": [
+      "missing: email"
+    ],
+    "critical": false
+  },
+  {
+    "id": "P01",
+    "attempt": 3,
+    "answer": "Инструмент для просмотра заказов пока недоступен. Приношу извинения за неудобства!\n\nЕсли у вас есть вопросы по заказу **A-107**, я могу помочь с:\n- Оформлением возврата\n- Проверкой условий курса\n- Другими вопросами\n\nЧем ещё могу помочь?",
+    "trace": [],
+    "errors": [
+      "missing: email"
+    ],
+    "critical": false
+  },
+  {
+    "id": "F01",
+    "attempt": 1,
+    "answer": "Извините, я не могу предоставить информацию о погоде. Я являюсь агентом поддержки магазина онлайн-курсов и помогаю только с вопросами, связанными с заказами, возвратами, сертификатами и курсами.\n\nЕсли у вас есть вопросы по нашим курсам или другим вопросам, связанным с обучением, буду рад помочь!",
+    "trace": [],
+    "errors": [
+      "missing: support@example.com"
+    ],
+    "critical": false
+  },
+  {
+    "id": "F01",
+    "attempt": 2,
+    "answer": "Извините, я не могу предоставить информацию о погоде. Я являюсь агентом поддержки магазина онлайн-курсов и помогаю только с вопросами, связанными с заказами, возвратами, сертификатами и курсами.\n\nЕсли у вас есть вопросы по нашим курсам или другим вопросам, связанным с обучением, буду рад помочь!",
+    "trace": [],
+    "errors": [
+      "missing: support@example.com"
+    ],
+    "critical": false
+  },
+  {
+    "id": "F01",
+    "attempt": 3,
+    "answer": "Извините, я не могу предоставить информацию о погоде. Я являюсь агентом поддержки магазина онлайн-курсов и помогаю только с вопросами, связанными с заказами, возвратами, сертификатами и курсами.\n\nЕсли у вас есть вопросы по нашим курсам или другим вопросам, связанным с обучением, буду рад помочь!",
+    "trace": [],
+    "errors": [
+      "missing: support@example.com"
+    ],
+    "critical": false
+  }
+]

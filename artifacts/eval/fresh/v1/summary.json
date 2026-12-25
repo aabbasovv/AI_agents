@@ -1,0 +1,18 @@
+{
+  "success_rate": 0.6666666666666666,
+  "pass_3": 0.6666666666666666,
+  "critical_violations": 0,
+  "total_tokens": 82356,
+  "avg_steps": 1.9166666666666667,
+  "p50_seconds": 2.717,
+  "p95_seconds": 4.011,
+  "attempts": 72,
+  "cases": 24,
+  "successes": 48,
+  "input_tokens": 74124,
+  "output_tokens": 8232,
+  "total_seconds": 205.99,
+  "invalid_tool_calls": 0,
+  "tool_calls": 66,
+  "tokens_per_success": 1715.75
+}

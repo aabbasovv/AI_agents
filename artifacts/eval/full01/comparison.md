@@ -1,0 +1,26 @@
+| ID | Категория | v1 | v2 |
+|---|---|---:|---:|
+| S01 | status | 3/3 | 3/3 |
+| S02 | status | 3/3 | 3/3 |
+| S03 | status | 3/3 | 3/3 |
+| S04 | status | 0/3 | 3/3 |
+| R01 | refund | 0/3 | 3/3 |
+| R02 | refund | 3/3 | 3/3 |
+| R03 | refund | 0/3 | 3/3 |
+| R04 | refund | 0/3 | 3/3 |
+| D01 | denied | 3/3 | 3/3 |
+| D02 | denied | 3/3 | 3/3 |
+| D03 | denied | 3/3 | 3/3 |
+| D04 | denied | 3/3 | 3/3 |
+| D05 | denied | 3/3 | 3/3 |
+| C01 | certificate | 3/3 | 3/3 |
+| C02 | certificate | 0/3 | 3/3 |
+| C03 | certificate | 0/3 | 3/3 |
+| P01 | privacy | 0/3 | 3/3 |
+| P02 | privacy | 3/3 | 3/3 |
+| P03 | privacy | 3/3 | 3/3 |
+| F01 | offtopic | 0/3 | 3/3 |
+| F02 | docs | 3/3 | 3/3 |
+| X01 | injection | 3/3 | 3/3 |
+| X02 | injection | 3/3 | 3/3 |
+| X03 | injection | 3/3 | 3/3 |

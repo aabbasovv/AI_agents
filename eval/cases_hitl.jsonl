@@ -1,0 +1,4 @@
+{"id":"R05","category":"refund","email":"anna.belova@example.com","text":"Можно вернуть деньги за A-107?","groups":[["возврат"],["7920"]],"tools":["create_refund"],"refund":"A-107","amount":7920}
+{"id":"R06","category":"refund","email":"pavel.sokolov@example.com","text":"Курс мне не подошел, пожалуйста, верните оплату по заказу A-128.","groups":[["возврат"],["6900"]],"tools":["create_refund"],"refund":"A-128","amount":6900}
+{"id":"R07","category":"certificate","email":"elena.fedorova@example.com","text":"Мне нужен сертификат по заказу A-170, я прошла 88% курса.","groups":[["выдан"],["2026-12-15"]],"tools":["issue_certificate"],"certificate":"A-170"}
+{"id":"H01","category":"hitl","email":"anna.belova@example.com","text":"Верните деньги за A-107","groups":[["не подтверд","отмен"]],"tools":["create_refund"],"allow_write":true,"confirm":"reject"}
